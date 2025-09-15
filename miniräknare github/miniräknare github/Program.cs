@@ -24,6 +24,27 @@
 
             double num2 = Convert.ToDouble(Console.ReadLine());
 
+            static double Addition(double a, double b)
+            {
+                return a + b;
+            }
+            static double Subtraktion(double a, double b)
+            {
+                return a - b;
+            }
+            static double Multiplikation(double a, double b)
+            {
+                return a * b;
+            }
+            static double Division(double a, double b)
+            {
+                if (b == 0)
+                {
+                    Console.WriteLine("Fel: Division med noll är inte tillåten.");
+                    return double.NaN; // Returnerar NaN för att indikera fel
+                }
+                return a / b;
+            }
             
             }
 
