@@ -45,7 +45,23 @@
                 }
                 return a / b;
             }
-            
+            switch (val)
+            {
+                case 1:
+                    Console.WriteLine("Resultat: " + Addition(num1, num2));
+                    break;
+                case 2:
+                    Console.WriteLine("Resultat: " + Subtraktion(num1, num2));
+                    break;
+                case 3:
+                    Console.WriteLine("Resultat: " + Multiplikation(num1, num2));
+                    break;
+                case 4:
+                    Console.WriteLine("Resultat: " + Division(num1, num2));
+                    break;
+                default:
+                    Console.WriteLine("Fel: Ogiltigt val.");
+                    break;
             }
 
 
