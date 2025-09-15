@@ -1,0 +1,35 @@
+﻿namespace miniräknare_github
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+           Console.WriteLine("Välj en operation:");
+
+              Console.WriteLine("1. Addition");
+
+            Console.WriteLine("2. Subtraktion");
+
+            Console.WriteLine("3. Multiplikation");
+
+            Console.WriteLine("4. Division");
+
+            int val = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Ange det första talet:");
+
+            double num1 = Convert.ToDouble(Console.ReadLine());
+
+            Console.WriteLine("Ange det andra talet:");
+
+            double num2 = Convert.ToDouble(Console.ReadLine());
+
+            
+            }
+
+
+
+
+        }
+    }
+}
